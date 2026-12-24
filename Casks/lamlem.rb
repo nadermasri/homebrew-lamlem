@@ -1,6 +1,6 @@
 cask "lamlem" do
-  version "0.3.0"
-  sha256 "1fedb40e1009497df29afef9deb6051ade99788e1d2aec8ac8dafd16bc377ae1"
+  version "0.4.0"
+  sha256 "8e82195444cd0f2db6e6b7c06b8ac93be805443b8f9afeea5d617dc2bc7a6999"
 
   url "https://github.com/nadermasri/lamlem/releases/download/v#{version}/Lamlem-#{version}.zip"
   name "Lamlem"
